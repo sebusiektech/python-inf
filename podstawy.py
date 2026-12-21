@@ -1,3 +1,5 @@
+from sys import float_repr_style
+
 print("Hello World")
 
 print("Hello", 67)
@@ -79,3 +81,69 @@ print("Punkty: " + str(punkty))
 #typ wyniku zależy od typu dzielenia, dla / wypisze typ float nawet jak nie ma reszty // zwraca dzielenie całkowite
 print(10 / 2)
 print(10 // 2)
+
+#funkcja int() zmienia liczby zmienno przecinkowe tak ze usuwa to co stoi po kropce, dopiero funkcja round() zaokrągla
+typ_float = 3.9
+Typ_float = -3.9
+print(int(typ_float))
+print(int(Typ_float))
+print(round(typ_float))
+
+#aby zamienić taki przypadek na int najpierw trzeba przekształcić zmienną na float potem na int
+TypFloat = "3.5"
+print(int(float(TypFloat)))
+
+#napisy porównuje się od lewej do prawej, od pierwszego znaku wszystko zaleźy
+print("12" < "9") #python porównuje 1 z 9 dlatego bedzie True
+print(12 < 9)
+
+#przed zrobieniem instrukcji warunkowej można sprawdzić porównanie czy będzie true czy false
+zmienna = 17
+print(zmienna >= 19)
+print(not zmienna >= 19)    #zwróci true ponieważ not odwraca porównanie na znak przeciwny
+
+#przykladowa intrukcja warunkowa, ostatnia linia jest bez wcięcia więc wypisze sie w kazdym przypadku
+prog_punktow = 30
+if prog_punktow >= 30:
+    print("Zdane")
+else:
+    print("Nie zdane")
+print("koniec instrukcji warunkowej")
+
+wynik = 90
+if wynik >= 90:
+    print("bardzo dobry")
+elif wynik >= 75:
+    print("dobry")
+elif wynik >= 50:
+    print("dostateczny")
+else:
+    print("Niezaliczone")
+
+#% modulo sprawdza reszte z dzielenia, mozna w ten sposób sobie zobaczyc np czy liczba jest parzysta czy nieparzysta
+n = 7
+if n % 2 == 0:
+    print("parzyste")
+else:
+    print("nieparzyste")
+
+#czasem musza byc spelnione dwa warunki naraz w tym przypadku stosujemy and, wykona się jeśli będą spełnione dwa warunki na raz
+srednia = 4.85
+zachowanie = 5
+if srednia >= 4.75 and zachowanie >= 5:
+    print("wyroznienie")
+else:
+    print("bez wyroznienia")
+
+#operatorowi or wystarczy jeden prawdziwy warunek, po obu stronach musi jednak stać to samo porównanie
+#po prawej stronie stoi sam napis niedziela wiec wiadomo ze python wypluje prawdę choć dzien ma wartosc srodaś
+dzien = "sroda"
+if dzien == "sobota" or "niedziela":
+    print("weekend")
+else:
+    print("dzien roboczy")
+
+#zamiast porównań możemy zapisać łańcuch porównan tak jak w matematyce
+wartosc = 4
+print(7 > wartosc < 10)
+print(wartosc < 7 and wartosc < 10)
