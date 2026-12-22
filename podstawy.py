@@ -147,3 +147,32 @@ else:
 wartosc = 4
 print(7 > wartosc < 10)
 print(wartosc < 7 and wartosc < 10)
+
+#zmienna imie dostaje wartość z inputa, w takim stanie dostaje tym string
+imie = input("Podaj imie: ")
+print(f"Cześć! {imie}")
+print(type(imie))
+
+#żeby przypisać z inputa do zmiennej na przykład liczbe calkowita trzeba przed nim postawic int()
+#najpierw wykona sie input a nastepnie zmieni typ zmiennej na int
+liczba = int(input("Podaj liczbe: "))
+print(f"Następna liczba to: {liczba + 1}")
+print(type(liczba))
+
+#przykładowy kalkulator dodawania z użyciem inputa
+pierwsza = int(input("Podaj pierwsza liczbe: "))
+druga = int(input("Podaj druga liczbe: "))
+print(pierwsza + druga)
+
+#Jeśli program przyjmuje tylko pewne liczby z zakresu, mozna uzyc ifa po wczytaniu liczby przez uzytkownika
+rzut = int(input("Podaj liczbe od 3 do 10: "))
+
+if rzut < 3 or rzut > 10:
+    print("liczba jest spoza przedzialu!")
+else:
+    print(f"Wybrana liczba to {rzut}, ktora miesci sie w przedziale")
+
+#jeśli chcemy na przyklad dodac liczby zmienno przecinkowe wybrane przez uzytkownika mozemy uzyc float i reszta tak samo
+liczba1 = float(input("Podaj pierwsza liczbe: "))
+liczba2 = float(input("Podaj druga liczbe: "))
+print(liczba1 + liczba2)
