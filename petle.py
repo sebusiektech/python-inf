@@ -57,6 +57,8 @@ for i in liczby:
 print(suma)
 print(ile)
 
+print()
+
 # dziesietna = int(input("Podaj dziesietna: "))
 # binarna = ""
 #
@@ -68,3 +70,72 @@ print(ile)
 #         dziesietna = dziesietna // 2
 #         binarna = "0" + binarna
 # print(binarna)
+
+#pętla while
+
+#pętla wykona się 3 razy wypisze 0 1 2, wypisuje t do momentu kiedy t będzie rowne 3 wtedy warunek staje sie fałszywy
+t = 0
+while t < 3:
+    print(t)
+    t += 1
+
+print()
+#warunek ma znaczenie bo jak damy <= 3 to wypisze nam od 0 do 3 a nie od 0 do 2
+u = 0
+while u <= 3:
+    print(u)
+    u += 1
+
+print()
+
+#program pokazujący ile razy trzeba podwoić liczbę 1 żeby przekroczyć 50, wypisze sie ile obrotów potrzebuje program i ostatnia liczbe
+o = 0
+p = 1
+while p < 50:
+    o += 1
+    p = p * 2
+print(p, o)
+
+#gdy pętla od razu jest fałszywa to wypisze juz te wartosci zmiennych które były przypisane na poczatku, ominie petle od razu przejdzie do printa
+
+ile = 0
+wartosc = 80
+while wartosc <= 50:
+    ile += 1
+    wartosc = wartosc * 2
+print(ile, wartosc)
+
+print()
+#gdy szukasz pierwszej liczby z tabeli, która spełnia dany warunek możesz użyć break
+#wróćmy na chwilkę do pętli for
+#większe są dwie liczby 12 i 16 ale program ma za zadanie wypisac pierwsza taka liczbe która się pojawia w tabeli
+
+tabelka = [1, 3, 4, 12, 5, 16]
+
+for liczba in tabelka:
+    if liczba > 10:
+        print(liczba)
+        break
+
+print()
+
+#while True jest zawsze prawdziwe wiec mozna ja zatrzymac tylko breakiem, mozna zrobic taki program że wypisze pierwsza liczbe podzielna przez 7
+n = 38
+
+while True:
+    if n % 7 == 0:
+        break
+    n += 1
+print(n)
+
+print()
+
+#w tym programie mamy pewna liczbe pod zmienna v, chcemy aby petla przeszla przez kazda liczbe od konca i dodała ją do sumy
+#w takim przypadku bedzie dodawanie 2 + 7 + 0 + 4 = 13
+v = 4072
+suma = 0
+
+while v > 0:
+    suma += v % 10
+    v = v // 10
+print(suma)
